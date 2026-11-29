@@ -2,7 +2,7 @@
   <img src="assets/banner.jpg" alt="BlendPal & BlendPal Pro — AI Assistant & Studio Suite for Blender" width="560" />
 </p>
 
-<h1 align="center">BlendPal &amp; BlendPal Pro (v2.0.0)</h1>
+<h1 align="center">BlendPal &amp; BlendPal Pro (v2.0.1)</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Blender-4.2%20%E2%80%93%205.x-EA7600?style=flat-square&logo=blender&logoColor=white" alt="Blender 4.2 - 5.x" />
@@ -14,14 +14,17 @@ A lightweight, zero-dependency, multi-provider AI assistant and studio suite for
 Bring your own API key (Google AI Studio, OpenRouter, OpenAI, Anthropic, DeepSeek, or Custom endpoints), use your existing **Google Antigravity CLI (`agy`)**, **Claude Code**, or **OpenAI Codex** subscription at **$0 extra API cost**, or run 100% free offline with **Local Ollama**.
 
 > **Download BlendPal (Standard — Free / $0+ Pay What You Want):**  
-> **[Get BlendPal v2.0.0 on Gumroad](https://pkrisppy.gumroad.com/l/blendpal)**
+> **[Get BlendPal v2.0.1 on Gumroad](https://pkrisppy.gumroad.com/l/blendpal)**
 >
 > **Upgrade to BlendPal Pro (AI Studio Suite — One-Time Purchase):**  
-> **[Get BlendPal Pro v2.0.0 on Gumroad](https://pkrisppy.gumroad.com/l/blendpal-pro)** *(Launch Early-Bird 25% Off with code `EARLYBIRD25` through Dec 25, 2026)*
+> **[Get BlendPal Pro v2.0.1 on Gumroad](https://pkrisppy.gumroad.com/l/blendpal-pro)** *(Launch Early-Bird 25% Off with code `EARLYBIRD25` through Dec 25, 2026)*
 
 ---
 
-## What's New in v2.0.0
+## What's New in v2.0.1
+- **Built-in OpenAI Codex CLI (`$0` Subscription) Image Generation:** ChatGPT Plus/Pro subscribers using `OpenAI Codex` CLI can now generate AI images and seamless textures at **$0 extra API cost** via Codex's built-in `image_generation` tool — or choose `OpenAI Codex CLI` as a backup `$0` Image Generator for any other provider.
+
+### Also New in v2.0.0
 - **Google Antigravity CLI (`agy`) + Live Quota Meter:** Connect your Google subscription at **$0 API cost** with dynamic model discovery, streaming, Vision, built-in image generation, and a live **5-Hour & Weekly Quota Meter** (Gemini & Claude/GPT pools with reset countdowns) right in Preferences and the Sidebar Header.
 - **Native Vision Across All 3 Subscription CLIs:** Claude Code CLI now supports native Vision alongside Antigravity CLI and OpenAI Codex CLI.
 - **Local `$0` PBR Normal & Height Map Baker:** Instantly bakes tileable Normal and Displacement maps locally inside Blender (powered by bundled `numpy`) for **AI Material Auto-PBR** and **Seamless Texture Generator**.
@@ -74,7 +77,7 @@ BlendPal is actively developed — **all v2.x Pro updates are included free** fo
 ---
 
 ## Installation
-1. Download `blendpal-v2.0.0.zip` ([Standard](https://pkrisppy.gumroad.com/l/blendpal)) or `blendpal-pro-v2.0.0.zip` ([Pro](https://pkrisppy.gumroad.com/l/blendpal-pro)) from Gumroad.
+1. Download `blendpal-v2.0.1.zip` ([Standard](https://pkrisppy.gumroad.com/l/blendpal)) or `blendpal-pro-v2.0.1.zip` ([Pro](https://pkrisppy.gumroad.com/l/blendpal-pro)) from Gumroad.
 2. In Blender, go to **Edit → Preferences → Add-ons → Install from Disk...** and select the `.zip` file.
 3. Enable **BlendPal** (or **BlendPal Pro**).
 4. Choose your **AI Service** (BYOK API key, `$0` Subscription CLI, or Local Ollama) and click **Connect & Load Models**.
