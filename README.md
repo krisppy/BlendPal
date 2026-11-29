@@ -1,4 +1,14 @@
-# BlendPal & BlendPal Pro (v2.0.0)
+<p align="center">
+  <img src="assets/banner.jpg" alt="BlendPal & BlendPal Pro — AI Assistant & Studio Suite for Blender" width="560" />
+</p>
+
+<h1 align="center">BlendPal &amp; BlendPal Pro (v2.0.0)</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Blender-4.2%20%E2%80%93%205.x-EA7600?style=flat-square&logo=blender&logoColor=white" alt="Blender 4.2 - 5.x" />
+  <a href="https://pkrisppy.gumroad.com/l/blendpal"><img src="https://img.shields.io/badge/BlendPal%20Standard-Free%20%2F%20PWYW-10b981?style=flat-square" alt="BlendPal Standard" /></a>
+  <a href="https://pkrisppy.gumroad.com/l/blendpal-pro"><img src="https://img.shields.io/badge/BlendPal%20Pro-AI%20Studio%20Suite-f97316?style=flat-square" alt="BlendPal Pro" /></a>
+</p>
 
 A lightweight, zero-dependency, multi-provider AI assistant and studio suite for **Blender 4.2 – 5.x** (4.2 LTS, 4.5 LTS, and 5.0–5.3+).  
 Bring your own API key (Google AI Studio, OpenRouter, OpenAI, Anthropic, DeepSeek, or Custom endpoints), use your existing **Google Antigravity CLI (`agy`)**, **Claude Code**, or **OpenAI Codex** subscription at **$0 extra API cost**, or run 100% free offline with **Local Ollama**.
