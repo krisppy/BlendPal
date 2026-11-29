@@ -49,6 +49,20 @@ Bring your own API key (Google AI Studio, OpenRouter, OpenAI, Anthropic, DeepSee
 
 ---
 
+## Public Roadmap
+BlendPal is actively developed — **all v2.x Pro updates are included free** for BlendPal Pro owners, and Standard continues receiving free core, provider, and Blender 4.2–5.x updates.
+
+- **v2.1.0 (Up Next — AI Art Director & Reference-to-3D):**
+  - **AI Image-to-FloorPlan + 4-Style Stairs & Real Scale Calibration** *(Built · In Testing)*
+  - **AI Visual Polish Loop** with live Before/After *(Built · In Testing)*
+  - **AI Shot & Camera Matcher** & **1-Click "Match Reference Shot"** *(Up Next)*
+- **v2.2.0 (Planned):** AI Motion & Keyframe Director, AI Spatial Set-Dressing & Placement
+- **v2.3.0 (Planned):** AI Driver & Rig Expression Builder, AI Node-Tree Organizer & Upgrader
+
+👉 See the full details in **[ROADMAP.md](ROADMAP.md)** or suggest features in **[Issues](https://github.com/krisppy/BlendPal/issues)**.
+
+---
+
 ## Installation
 1. Download `blendpal-v2.0.0.zip` ([Standard](https://pkrisppy.gumroad.com/l/blendpal)) or `blendpal-pro-v2.0.0.zip` ([Pro](https://pkrisppy.gumroad.com/l/blendpal-pro)) from Gumroad.
 2. In Blender, go to **Edit → Preferences → Add-ons → Install from Disk...** and select the `.zip` file.
