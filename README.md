@@ -83,5 +83,6 @@ BlendPal is actively developed — **all v2.x Pro updates are included free** fo
 4. Choose your **AI Service** (BYOK API key, `$0` Subscription CLI, or Local Ollama) and click **Connect & Load Models**.
 5. Open the sidebar (`N`) in the 3D Viewport, Image Editor, Node Editor, or Text Editor → **BlendPal** tab — or press **`Alt + ~`** (Grave Accent) for Quick Chat or **`Ctrl + ;`** for the Live Shortcut Finder.
 
-## Feedback & Bug Reports
-Found a bug or have a feature request? Open an issue in the **[Issues](https://github.com/krisppy/BlendPal/issues)** tab!
+## Feedback, Bug Reports & Discussions
+- **Bug Reports & Feature Requests:** Open a structured report in **[Issues](https://github.com/krisppy/BlendPal/issues/new/choose)**.
+- **Questions, Tips & Ideas:** Join the community in **[Discussions](https://github.com/krisppy/BlendPal/discussions)**.
