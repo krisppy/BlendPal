@@ -7,20 +7,22 @@
 
 ---
 
-## v2.1.0 — AI Art Director & Reference-to-3D *(Pro — Up Next)*
-*Turn reference images and floor plans into real lights, cameras, looks, and architectural 3D blockouts.*
+## v2.1.0 — AI Art Director & Shot Matching *(Pro — Up Next)*
+*Turn reference images into real lights, cameras, and film looks — plus iterative AI visual polish.*
 
 | Feature | Status | What It Does |
 | :--- | :---: | :--- |
-| **AI Image-to-FloorPlan + 4-Style Stairs & Real Scale Calibration** | `Built · In Testing` | Drop any 2D/3D floor plan image to generate clean, watertight 3D walls, doors, windows, frames/glass, floor slab, and 4-style 3D staircases (Straight, U-Turn, L-Shape, Spiral) — plus 1-click real-world X/Y scale calibration from any known wall edge. |
 | **AI Visual Polish Loop** | `Built · In Testing` | Capture your live 3D Viewport or a quick Camera preview, let Vision AI diagnose lighting, material, exposure, and grade issues, auto-apply safe native Blender adjustments, and toggle live **Before ↔ After** (preserving your manual tweaks) or run multi-pass refinement. |
-| **AI Shot & Camera Matcher** | `Up Next` | Drop any film still or product photo — Vision AI estimates focal length (mm), camera height/angle, framing, and depth of field, then positions and configures your active Blender Camera to match. |
-| **1-Click "Match Reference Shot"** | `Up Next` | Combines Camera Matcher + Vision Image-to-Lighting + Compositor Look-Dev into a single guided pipeline so one reference frame sets up camera, lighting, and color grade together. |
+| **AI Shot & Camera Matcher** | `Built · In Testing` | Drop any film still or product photo — Vision AI estimates focal length (mm), camera height/angle, framing, and depth of field, then positions and configures your active Blender Camera to match. |
+| **1-Click "Match Reference Shot"** | `Built · In Testing` | Combines Camera Matcher + Vision Image-to-Lighting + Compositor Look-Dev into a single guided pipeline so one reference frame sets up camera, lighting, and color grade together. |
 
 ### Included in v2.1.0 for Both Standard & Pro
+- **Unified Vertical Colored Icon Rail & Local Auto-Save Chat History:** Clean single-panel workflow tabs (`ALL`, `LOOK`, `LIGHT`, `POSE`, `DEV`, `HISTORY`), `Ctrl + Enter` send, and automatic local JSON chat history.
 - **Prompt-Aware "Roll 3 Variations":** Typing a topic in any AI dialog turns *Roll Ideas* into *Roll 3 Variations* tailored around your idea.
 - **Improved Material & Ambient Occlusion Prompts:** Cleaner corner contact shading and richer contrast out of the box for procedural and edited materials.
 - **Ongoing Blender 4.2 LTS – 5.3+ & Provider Updates.**
+
+> **Note on ArchViz / Floor Plans:** 2D Image-to-FloorPlan has graduated into its own dedicated ArchViz add-on in development so BlendPal stays fast, focused, and uncluttered.
 
 ---
 

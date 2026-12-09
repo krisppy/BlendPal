@@ -65,10 +65,10 @@ Bring your own API key (Google AI Studio, OpenRouter, OpenAI, Anthropic, DeepSee
 ## Public Roadmap
 BlendPal is actively developed — **all v2.x Pro updates are included free** for BlendPal Pro owners, and Standard continues receiving free core, provider, and Blender 4.2–5.x updates.
 
-- **v2.1.0 (Up Next — AI Art Director & Reference-to-3D):**
-  - **AI Image-to-FloorPlan + 4-Style Stairs & Real Scale Calibration** *(Built · In Testing)*
+- **v2.1.0 (Up Next — AI Art Director & Shot Matching):**
   - **AI Visual Polish Loop** with live Before/After *(Built · In Testing)*
-  - **AI Shot & Camera Matcher** & **1-Click "Match Reference Shot"** *(Up Next)*
+  - **AI Shot & Camera Matcher** & **1-Click "Match Reference Shot"** *(Built · In Testing)*
+  - **Unified Vertical Icon Rail & Local Auto-Save Chat History** *(Standard & Pro · Built · In Testing)*
 - **v2.2.0 (Planned):** AI Motion & Keyframe Director, AI Spatial Set-Dressing & Placement
 - **v2.3.0 (Planned):** AI Driver & Rig Expression Builder, AI Node-Tree Organizer & Upgrader
 
