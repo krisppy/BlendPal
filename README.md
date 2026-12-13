@@ -2,7 +2,7 @@
   <img src="assets/banner.jpg" alt="BlendPal & BlendPal Pro — AI Assistant & Studio Suite for Blender" width="560" />
 </p>
 
-<h1 align="center">BlendPal &amp; BlendPal Pro (v2.0.1)</h1>
+<h1 align="center">BlendPal &amp; BlendPal Pro (v2.0.2)</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Blender-4.2%20%E2%80%93%205.x-EA7600?style=flat-square&logo=blender&logoColor=white" alt="Blender 4.2 - 5.x" />
@@ -14,14 +14,21 @@ A lightweight, zero-dependency, multi-provider AI assistant and studio suite for
 Bring your own API key (Google AI Studio, OpenRouter, OpenAI, Anthropic, DeepSeek, or Custom endpoints), use your existing **Google Antigravity CLI (`agy`)**, **Claude Code**, or **OpenAI Codex** subscription at **$0 extra API cost**, or run 100% free offline with **Local Ollama**.
 
 > **Download BlendPal (Standard — Free / $0+ Pay What You Want):**  
-> **[Get BlendPal v2.0.1 on Gumroad](https://pkrisppy.gumroad.com/l/blendpal)**
+> **[Get BlendPal v2.0.2 on Gumroad](https://pkrisppy.gumroad.com/l/blendpal)**
 >
 > **Upgrade to BlendPal Pro (AI Studio Suite — One-Time Purchase):**  
-> **[Get BlendPal Pro v2.0.1 on Gumroad](https://pkrisppy.gumroad.com/l/blendpal-pro)** *(Launch Early-Bird 25% Off with code `EARLYBIRD25` through Dec 25, 2026)*
+> **[Get BlendPal Pro v2.0.2 on Gumroad](https://pkrisppy.gumroad.com/l/blendpal-pro)** *(Launch Early-Bird 25% Off with code `EARLYBIRD25` through Dec 25, 2026)*
 
 ---
 
-## What's New in v2.0.1
+## What's New in v2.0.2
+- **Opt-In AI Code Auto-Run & Sensitive-Module Confirmation:** Auto-Run is now **off by default** across all AI code generators (Material, Edit Material, Image-to-Material, World, Geometry Nodes, GeoNodes Agent, and Script Fix) with clear UI risk notices. Any generated script importing sensitive modules (`os`, `subprocess`, `socket`, `shutil`, etc.) is blocked from auto-running and triggers an explicit red confirmation popup before manual execution.
+- **Full `Allow Online Access` Gating:** All network activity—including AI requests, startup OpenRouter credit checks, Antigravity quota checks, and recommended model list refreshes—now strictly respects Blender's `bpy.app.online_access` preference.
+- **Antigravity CLI `--sandbox`:** `agy` CLI sessions now run with `--sandbox` enabled for terminal restrictions.
+- **Image-Only Model Dropdown:** Dedicated Image Generator providers (OpenRouter, OpenAI, Gemini) now feature a searchable image-only model dropdown + Refresh button in Preferences.
+- **Theme-Aware "Roll 3 Ideas":** Clicking **Roll 3 Ideas** across all dialogs now builds 3 variations directly around your typed prompt/instructions.
+
+### Also New in v2.0.1
 - **Built-in OpenAI Codex CLI (`$0` Subscription) Image Generation:** ChatGPT Plus/Pro subscribers using `OpenAI Codex` CLI can now generate AI images and seamless textures at **$0 extra API cost** via Codex's built-in `image_generation` tool — or choose `OpenAI Codex CLI` as a backup `$0` Image Generator for any other provider.
 
 ### Also New in v2.0.0
